@@ -33,15 +33,6 @@ It does not include, sell or unlock capes. It does not include cheats.
 
 Application (client) ID: `b7e185a2-c7e5-4acc-8be2-f9fd01c00aea`
 
-## Your data
-
-- Microsoft and Minecraft tokens stay in memory and are discarded when you close the launcher. The launcher removes your
-  Minecraft token from the game log it saves.
-- When you sign in, your public Minecraft username and UUID are saved in TopCuentas, the TopStudios account system. This
-  stops other people from using your username there. TopCuentas never receives your Microsoft or Minecraft tokens. It asks
-  Mojang to confirm who you are, as a Minecraft server does when you join.
-- To have your username and UUID removed, write to the contact address below.
-
 ## Contact
 
 topstudiosmc@gmail.com
