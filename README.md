@@ -42,11 +42,6 @@ Application (client) ID: `b7e185a2-c7e5-4acc-8be2-f9fd01c00aea`
   Mojang to confirm who you are, as a Minecraft server does when you join.
 - To have your username and UUID removed, write to the contact address below.
 
-## Other TopStudios launcher
-
-TopStudios also has a separate launcher called TopLauncher, which allows offline usernames. TopLauncher Premium is a
-different application, has no offline mode, and keeps its data in a different folder.
-
 ## Contact
 
 topstudiosmc@gmail.com
@@ -69,5 +64,3 @@ Launcher independiente de Windows para Minecraft: Java Edition, hecho por TopStu
 - **Tu nick y tu UUID**, que son públicos, se guardan en TopCuentas para que nadie más use tu nick allí. Puedes pedir que
   se borren escribiendo a topstudiosmc@gmail.com.
 - **No incluye, vende ni desbloquea capas**, y no incluye trampas.
-- **TopLauncher es otro launcher de TopStudios** que sí permite nicks sin conexión. TopLauncher Premium es una aplicación
-  distinta y guarda sus datos en otra carpeta.
